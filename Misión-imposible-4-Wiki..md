@@ -87,6 +87,6 @@ Y por último el fichero de la palabras del juego del ahorcado _palabras_ahorcad
 
 Por último añado el diagrama de flujo para terminar de entender bien el funcionamiento del juego:
 
-[Diagrama](https://github.com/aigora/twE100_2122-mision-imposible-4-aprobar/blob/master/diagrama%20final%202.drawio.pdf)
+[Diagrama](https://github.com/aigora/twE100_2122-mision-imposible-4-aprobar/blob/master/mision%20imposibleFINAL.drawio.pdf)
 
 
