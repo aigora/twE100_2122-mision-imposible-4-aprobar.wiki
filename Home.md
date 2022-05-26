@@ -23,8 +23,6 @@ Salir:
 
 ![](https://github.com/aigora/twE100_2122-mision-imposible-4-aprobar/blob/master/images/4%20salir.png)
 
-O jugar un modo arcade en el cual puedes repetir todos los juegos sin límite de habitaciones para ver a que puntuación o habitación eres capaz de llegar.
-
 Las otras dos opciones son el modo fácil o el modo difícil, los dos modos son análogos, lo único que varia es cuanta puntuación se gana en cada juego, y la dificultad de estos, por lo que voy a mostrar la ejecución del modo fácil como ejemplo:
 
 ![](https://github.com/aigora/twE100_2122-mision-imposible-4-aprobar/blob/master/images/5modofacil.png)
@@ -88,6 +86,8 @@ El siguiente fichero es _normascaperoom.txt_ que simplemente se lee al comienzo 
 EL fichero de _instrucciones_nivel_dificil.txt_ también simplemente se lee para mostrar en pantalla las diferencias del nivel difícil con el fácil.
 
 Y por último el fichero de la palabras del juego del ahorcado _palabras_ahorcado.txt_ en el que están almacenadas las palabras que salen aleatoriamente en el juego, a este archivo se le pueden añadir nuevas palabras cuando se quiera, al hacerlo en un fichero es mas cómodo añadirlas.
+
+Finalmente hemos añadido en el menú un modo arcade en el cual puedes repetir todos los juegos sin límite de habitaciones para ver a que puntuación o habitación eres capaz de llegar.
 
 Por último añado el diagrama de flujo para terminar de entender bien el funcionamiento del juego:
 
