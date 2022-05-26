@@ -19,9 +19,11 @@ Desde el cual se puede ver la puntuación:
 
 ![](https://github.com/aigora/twE100_2122-mision-imposible-4-aprobar/blob/master/images/3%20puntuacion.png)
 
-O salir:
+Salir:
 
 ![](https://github.com/aigora/twE100_2122-mision-imposible-4-aprobar/blob/master/images/4%20salir.png)
+
+O jugar un modo arcade en el cual puedes repetir todos los juegos sin límite de habitaciones para ver a que puntuación o habitación eres capaz de llegar.
 
 Las otras dos opciones son el modo fácil o el modo difícil, los dos modos son análogos, lo único que varia es cuanta puntuación se gana en cada juego, y la dificultad de estos, por lo que voy a mostrar la ejecución del modo fácil como ejemplo:
 
@@ -60,6 +62,8 @@ El otro juego es el ahorcado:
 En este juego se te dan las opciones de probar con una letra o adivinar la palabra completa, cada vez que se intenta adivinar algo se pierde una vida, y si se acierta la letra se rellena en la línea de resultado, ejemplo:
 
 ![](https://github.com/aigora/twE100_2122-mision-imposible-4-aprobar/blob/master/images/letra.png)
+
+El tercer juego disponible es como el ahorcado pero se trata de adivinar un país siguiendo unas pistas, el funcionamiento es el mismo, si fallas se te da otra pista y se te resta una vida, y si aciertas consigues la llave.
 
 Y por último, al conseguir llegar a la habitación 4 en el modo fácil, se llega a la prueba final que es el trivia:
 
